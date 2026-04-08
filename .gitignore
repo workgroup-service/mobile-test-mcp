@@ -1,0 +1,6 @@
+.codex
+node_modules
+api-spec.md
+prompt.md
+.DS_Store
+logs
